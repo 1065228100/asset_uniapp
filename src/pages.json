@@ -1,0 +1,1648 @@
+{
+  "globalStyle": {
+    "navigationStyle": "default",
+    "navigationBarTitleText": "unibest",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFFFFF"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uv-(.*)": "@climblee/uv-ui/components/uv-$1/uv-$1.vue",
+      "^(?!z-paging-refresh|z-paging-load-more)z-paging(.*)": "z-paging/components/z-paging$1/z-paging$1.vue"
+    }
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#0366FF",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "iconPath": "/static/tabbar/message.png",
+        "selectedIconPath": "/static/tabbar/messageHL.png",
+        "pagePath": "pages/message/index",
+        "text": "消息",
+        "embossed": false
+      },
+      {
+        "iconPath": "/static/tabbar/order.png",
+        "selectedIconPath": "/static/tabbar/orderHL.png",
+        "pagePath": "pages/order/index",
+        "text": "工单",
+        "embossed": false
+      },
+      {
+        "iconPath": "/static/tabbar/service.png",
+        "selectedIconPath": "/static/tabbar/serviceHL.png",
+        "pagePath": "pages/service/index",
+        "text": "服务",
+        "embossed": false
+      },
+      {
+        "iconPath": "/static/tabbar/my.png",
+        "selectedIconPath": "/static/tabbar/myHL.png",
+        "pagePath": "pages/my/index",
+        "text": "我的",
+        "embossed": false
+      }
+    ]
+  },
+  "pages": [
+    {
+      "path": "pages/message/index",
+      "type": "home",
+      "unNeedLogin": true,
+      "style": {
+        "navigationBarTitleText": "消息",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "登录页"
+      }
+    },
+    {
+      "path": "pages/login/newIndex",
+      "type": "page",
+      "unNeedLogin": true,
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "登录",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/message/detail",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "消息详情",
+        "enablePullDownRefresh": false,
+        "disableScroll": false
+      }
+    },
+    {
+      "path": "pages/my/bankCard",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "银行卡管理",
+        "navigationBarBackgroundColor": "#F4F5F6",
+        "backgroundColor": "#F4F5F6",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "type": "page",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/myInfos/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "个人信息"
+      }
+    },
+    {
+      "path": "pages/myPassword/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/order/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "工单",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/service/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "服务",
+        "enablePullDownRefresh": false,
+        "disableScroll": false
+      }
+    },
+    {
+      "path": "pages/create/inspection/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "新建巡检工单",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    },
+    {
+      "path": "pages/create/repair/index",
+      "type": "page",
+      "style": {
+        "navigationBarTitleText": "新建维修工单",
+        "enablePullDownRefresh": false,
+        "disableScroll": true
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages-sub",
+      "pages": [
+        {
+          "path": "bindBankCard/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "添加银行卡",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "camera/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "拍照"
+          }
+        },
+        {
+          "path": "certificationPage/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "从业资格证书",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "certificationPage/upload",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "证书认证",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "checkOrderAdd/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "资产摸底录入"
+          }
+        },
+        {
+          "path": "checkOrderDetail/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "摸底工单详情"
+          }
+        },
+        {
+          "path": "earningsDetails/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "收益明细",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "entryProcess/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "工程师入驻",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "identityVerification/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "实名认证",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inStoreAdd/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "新增入库"
+          }
+        },
+        {
+          "path": "inStoreDetail/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "入库详情"
+          }
+        },
+        {
+          "path": "inStoreEdit/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "入库编辑"
+          }
+        },
+        {
+          "path": "messagePage/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "消息列表",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "noCriminal/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "无犯罪记录",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "noticeDetail/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "通知详情",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "noticePage/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "公告通知",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "noticeSearch/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "outStoreAdd/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "新增出库"
+          }
+        },
+        {
+          "path": "outStoreDetail/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "出库详情"
+          }
+        },
+        {
+          "path": "realName/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "实名认证",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "realName/liveDetection",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "人脸检测",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "serviceAddress/areaAddress",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "常驻地址",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "serviceAddress/areaPage",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "设置区域",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "serviceAddress/serviceArea",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "请选择服务范围",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "signInInfo/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "签到信息",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "skillCentre/category",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "选择类目",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "skillCentre/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "技能中心",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "skillCentre/previewSkill",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "确认技能",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "skillCentre/selectSkills",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "选择技能",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "skillCentre/verifySkills",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "验证技能",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "storeRecordDetail/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "出入库台账详情"
+          }
+        },
+        {
+          "path": "storeRecordEdit/index",
+          "type": "page",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "编辑出入库台账"
+          }
+        },
+        {
+          "path": "withdrawalAmount/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "零钱提现",
+            "enablePullDownRefresh": false,
+            "disableScroll": true,
+            "navigationBarBackgroundColor": "#f4f5f6"
+          }
+        },
+        {
+          "path": "withdrawalAmount/newIndex",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "提现",
+            "enablePullDownRefresh": false,
+            "disableScroll": true,
+            "navigationBarBackgroundColor": "#f4f5f6"
+          }
+        },
+        {
+          "path": "withdrawalHistory/index",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "提现记录",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "withdrawalPasswordSettings/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-order",
+      "pages": [
+        {
+          "path": "dutyService/approve",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "审核",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "dutyService/complete",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完工",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "dutyService/createOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "新建排班计划",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "dutyService/dashboard",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "值守看板",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "dutyService/detail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "值守工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "dutyService/home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "值守服务",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "dutyService/list",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "值守工单列表",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "dutyService/orderPool",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工单池列表",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "dutyService/performance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "engineeringDelivery/allEngineering",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/allOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/commentInfo",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "验收信息",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "engineeringDelivery/complete",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完工",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/constructionRegistration",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "施工登记",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/creatOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "创建工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "engineeringDelivery/engineerDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/equipmentList",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/finishInfo",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完成信息",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程交付",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/list",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/orderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/performance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "engineeringDelivery/performanceInfo",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效信息",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "engineeringDelivery/stepChart",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "阶段视图",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineeringDelivery/workOrderChart",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工单占比",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/allOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/complete",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完工",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/creatOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "创建工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "eventOrder/home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "事件工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/list",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/orderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "事项工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "eventOrder/performance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/allOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/complete",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完工",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/creatOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "创建巡检工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/inspectMenu",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "巡检清单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/inspectTaskEquipmentList",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "器材清单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/inspectTaskReport",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "巡检报告",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/inspectTaskTemp",
+          "type": "page",
+          "layout": "default",
+          "style": {
+            "navigationBarTitleText": "巡检模板",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/inspectionTasks",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检任务",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/list",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/orderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspectionOrder/performance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "inspectionOrder/taskDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检任务详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/assist",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "协作人员",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/backOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "退单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/cancelOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "取消工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/reappointOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "重新预约",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/returnOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "退回工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/shareOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工单分享",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/suspendOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工单挂起",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "publicTool/syncToCrowdsourcing",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "同步至众包单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "repairOrder/acceptanceEvaluation",
+          "type": "page"
+        },
+        {
+          "path": "repairOrder/allRepairOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/complete",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "完工",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/creatOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "创建报修工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "repairOrder/externalEvaluation",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "外部验收",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/list",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/orderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "repairOrder/performance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "publicTool/previewOrderDetail/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工单预览",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-performance",
+      "pages": [
+        {
+          "path": "index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "绩效管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "lookMyPerformance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "我的绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "lookOnSitePerformanceDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "站内绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "lookPersonPerformanceDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "人员绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "myPerformance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "我的绩效",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "onSitePerformance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "站内绩效",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "trafficPerformance",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "交通补贴绩效详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-server",
+      "pages": [
+        {
+          "path": "evaluate",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "验收",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineering/allEngineeringServices",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineering/engineerDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "engineering/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程服务",
+            "enablePullDownRefresh": true,
+            "onReachBottomDistance": 100
+          }
+        },
+        {
+          "path": "engineering/orderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "工程单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "filingManage/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "备案管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspection/InspectionTask",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检任务",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspection/InspectionWorkOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspection/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检服务",
+            "enablePullDownRefresh": true,
+            "onReachBottomDistance": 100
+          }
+        },
+        {
+          "path": "inspection/inspectionTaskDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检任务详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inspection/inspectionWorkOrderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "巡检工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/FlowOrderManagement",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "流转单管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/StockIn",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "入库管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/StockOut",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "出库管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/WarehouseStorage",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "仓库管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartService/addOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "新建流转单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartService/addStock",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartService/external",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "外协库存",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/flowOrderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "流转单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "备件管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/stockInDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/warehouseStorageOnline",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "线上库存",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartService/warehouseStorageOnlineDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "备件详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartsManager/CollaborativeInventory",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "协同库存",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/collaborativeApplication",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "协同申请",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/creatTransfer",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "新建货品移交",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartsManager/createGoodsApplication",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "新建货品申领单",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "sparePartsManager/flowOrderDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "流转详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/goodsApplyDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "申领单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/goodsDistribution",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "分配发货详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "备件管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/myGoodsApplicationList",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "我的申领单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/myStoreList",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/myStoreStatistics",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "我的库存统计",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/myTransferList",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "我的移交单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/orgStoreList",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/transferDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "移交单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "sparePartsManager/useGoodsDetail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "使用详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "filingManage/item/itemInfos",
+          "type": "page"
+        },
+        {
+          "path": "filingManage/item/listViewEngineer",
+          "type": "page"
+        },
+        {
+          "path": "filingManage/item/listViewProvider",
+          "type": "page"
+        },
+        {
+          "path": "filingManage/item/orgItem",
+          "type": "page"
+        },
+        {
+          "path": "maintenanceServices/home/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修运维",
+            "enablePullDownRefresh": true,
+            "onReachBottomDistance": 100
+          }
+        },
+        {
+          "path": "maintenanceServices/repair/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "报修",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "filingManage/item/listItem/engineer",
+          "type": "page"
+        },
+        {
+          "path": "filingManage/item/listItem/provider",
+          "type": "page"
+        },
+        {
+          "path": "maintenanceServices/order/action/rejectOrder",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "驳回工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "maintenanceServices/order/board/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "数据统计",
+            "enablePullDownRefresh": true,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "maintenanceServices/order/repairOrder/detail",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修工单详情",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "maintenanceServices/order/repairOrder/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "维修工单",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-assets",
+      "pages": [
+        {
+          "path": "home",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "资产管理",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "checkOrderList/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "资产摸底",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "inStoreList/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "设备入库记录",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "outStoreList/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "设备出库",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "storeRecordList/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "出入库台账",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-settledin",
+      "pages": [
+        {
+          "path": "apply/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "入驻邀请",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "history/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "查看历史",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        },
+        {
+          "path": "settleIn/index",
+          "type": "page",
+          "style": {
+            "navigationBarTitleText": "入驻申请",
+            "enablePullDownRefresh": false,
+            "disableScroll": false
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  // 默认格式化工具选择prettier
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // 保存的时候自动格式化
+  "editor.formatOnSave": true,
+  //开启自动修复
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.stylelint": "explicit"
+  },
+  // 配置stylelint检查的文件类型范围
+  "stylelint.validate": ["css", "scss", "vue", "html"], // 与package.json的scripts对应
+  "stylelint.enable": true,
+  "css.validate": false,
+  "less.validate": false,
+  "scss.validate": false,
+  "[shellscript]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+  "[dotenv]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // 配置语言的文件关联
+  "files.associations": {
+    "pages.json": "jsonc", // pages.json 可以写注释
+    "manifest.json": "jsonc" // manifest.json 可以写注释
+  },
+  "cSpell.words": [
+    "Aplipay",
+    "appstore",
+    "autofocus",
+    "autoscan",
+    "biangeng",
+    "chongxinyuyue",
+    "climblee",
+    "commitlint",
+    "datamatrix",
+    "dcloudio",
+    "Dfeige",
+    "easycom",
+    "Fbase",
+    "Fdemo",
+    "feige",
+    "Findex",
+    "Fpages",
+    "Froute",
+    "fullpath",
+    "gongdanxietong",
+    "guaqi",
+    "hdpi",
+    "iconfont",
+    "indate",
+    "Logined",
+    "nvue",
+    "pingjia",
+    "prew",
+    "proapp",
+    "qrcode",
+    "quickapp",
+    "quxiao",
+    "redispatch",
+    "refresherrefresh",
+    "REPASSWORD",
+    "scrolltolower",
+    "settledin",
+    "tabbar",
+    "Toutiao",
+    "tuidan",
+    "uniapp",
+    "unibest",
+    "unocss",
+    "uvui",
+    "VITE",
+    "Wechat",
+    "WechatMiniprogram",
+    "Weixin",
+    "xhdpi",
+    "xxhdpi",
+    "xxxhdpi",
+    "ZHYS"
+  ],
+  "typescript.tsdk": "node_modules\\typescript\\lib",
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "package.json": "pnpm-lock.yaml,pnpm-workspace.yaml,LICENSE,.gitattributes,.gitignore,.gitpod.yml,CNAME,.npmrc,.browserslistrc",
+    ".eslintrc.cjs": ".eslintignore,.prettierignore,.stylelintignore,.commitlintrc.*,.prettierrc.*,.stylelintrc.*,.eslintrc-auto-import.json,.editorconfig,.commitlint.cjs"
+  }
+}

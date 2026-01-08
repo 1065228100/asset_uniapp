@@ -1,0 +1,232 @@
+/* 首页样式 */
+.app-container {
+  min-height: 100vh;
+  padding: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  color: #333;
+  background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 100%);
+}
+/* 以下部分已使用UnoCSS替代 */
+// .header {
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: center;
+//   padding: 32rpx;
+//   background: linear-gradient(135deg, #4e73df 0%, #3662d1 100%);
+//   box-shadow: 0 6rpx 32rpx rgba(0, 0, 0, 0.08);
+//   border-bottom-left-radius: 32rpx;
+//   border-bottom-right-radius: 32rpx;
+
+.header-info {
+  .greeting {
+    // color: white;
+    // margin-bottom: 12rpx;
+    // font-weight: 600;
+    // font-size: 28rpx;
+    // display: flex;
+    // align-items: center;
+
+    // .greeting-icon {
+    //   margin-right: 16rpx;
+    //   font-size: 40rpx;
+    // }
+  }
+
+  .date-weather {
+    // display: flex;
+    // align-items: center;
+    // color: rgba(255, 255, 255, 0.9);
+    // font-size: 22rpx;
+
+    .date {
+      margin-right: 20rpx;
+    }
+
+    // .weather-info {
+    //   display: flex;
+    //   align-items: center;
+
+    //   .weather {
+    //     display: flex;
+    //     align-items: center;
+    //     margin-right: 20rpx;
+
+    //     .weather-icon {
+    //       width: 40rpx;
+    //       height: 40rpx;
+    //       margin-right: 8rpx;
+    //       background-size: contain;
+    //       background-repeat: no-repeat;
+
+    //       &.sunny {
+    //         background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24"><path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z"/><path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22"/></svg>');
+    //       }
+
+    //       &.cloudy {
+    //         background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24"><path d="M13 22H17C18.0609 22 19.0783 21.5786 19.8284 20.8284C20.5786 20.0783 21 19.0609 21 18C21 16.9391 20.5786 15.9217 19.8284 15.1716C19.0783 14.4214 18.0609 14 17 14H16.74C16.3659 12.551 15.5928 11.236 14.5062 10.2193C13.4196 9.20261 12.0638 8.50029 10.6 8.11"/></svg>');
+    //       }
+
+    //       &.rainy {
+    //         background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24"><path d="M16 13V21M8 13V21M12 15V23M20 16.58C21.0512 16.1196 21.9121 15.3116 22.4381 14.2916C22.964 13.2715 23.1231 12.1019 22.8886 10.9781C22.654 9.85439 22.0402 8.83239 21.1541 8.08238C20.2679 7.33237 19.1607 6.89999 18 6.87999C17.3627 5.37363 16.2088 4.12542 14.7134 3.31327C13.2181 2.50112 11.4826 2.16553 9.76445 2.3475C8.04628 2.52947 6.44574 3.21961 5.18056 4.31777C3.91539 5.41594 3.0601 6.86726 2.75999 8.47999"/></svg>');
+    //       }
+    //     }
+    //   }
+
+    //   .temperature {
+    //     margin-right: 20rpx;
+    //   }
+
+    //   .air-quality {
+    //     padding: 4rpx 16rpx;
+    //     border-radius: 40rpx;
+    //     font-size: 24rpx;
+    //     background: rgba(255, 255, 255, 0.15);
+
+    //     &.excellent {
+    //       background: rgba(0, 200, 83, 0.3);
+    //     }
+
+    //     &.good {
+    //       background: rgba(76, 175, 80, 0.3);
+    //     }
+
+    //     &.moderate {
+    //       background: rgba(255, 193, 7, 0.3);
+    //     }
+
+    //     &.unhealthy {
+    //       background: rgba(255, 87, 34, 0.3);
+    //     }
+    //   }
+    // }
+  }
+}
+
+.task-list {
+  .task-item {
+    display: flex;
+    align-items: center;
+    padding: 20rpx 0;
+    cursor: pointer;
+    border-bottom: 2rpx solid #edf2f9;
+    transition: all 0.2s;
+
+    &:active {
+      padding-right: 12rpx;
+      padding-left: 12rpx;
+      background-color: #f8fafd;
+      border-radius: 12rpx;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .task-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 64rpx;
+      height: 64rpx;
+      margin-right: 20rpx;
+      border-radius: 50%;
+
+      view {
+        width: 32rpx;
+        height: 32rpx;
+        color: white;
+      }
+
+      &.blue {
+        background: linear-gradient(135deg, #4e73df, #6487e4);
+      }
+
+      &.green {
+        background: linear-gradient(135deg, #36b9cc, #4dd4e7);
+      }
+
+      &.orange {
+        background: linear-gradient(135deg, #f6c23e, #f8cf60);
+      }
+    }
+
+    .task-content {
+      flex: 1;
+
+      .task-title {
+        margin-bottom: 6rpx;
+        font-size: 24rpx;
+        font-weight: 500;
+        color: #333;
+      }
+
+      .task-info {
+        display: flex;
+        font-size: 20rpx;
+        color: #666;
+
+        .task-time {
+          display: flex;
+          align-items: center;
+          margin-right: 16rpx;
+
+          view {
+            width: 22rpx;
+            height: 22rpx;
+            margin-right: 6rpx;
+          }
+        }
+
+        .task-location {
+          display: flex;
+          align-items: center;
+
+          view {
+            width: 22rpx;
+            height: 22rpx;
+            margin-right: 6rpx;
+          }
+        }
+      }
+    }
+  }
+}
+
+// 图标样式
+.icon-user,
+.icon-stats,
+.icon-workorder,
+.icon-device,
+.icon-task,
+.icon-repair,
+.icon-inspection,
+.icon-install,
+.icon-repair-order,
+.icon-inspection-order,
+.icon-installation-order,
+.icon-check-result,
+.icon-device-in,
+.icon-device-out,
+.icon-inventory,
+.icon-tag,
+.icon-repair-task,
+.icon-inspection-task,
+.icon-inventory-task,
+.icon-time,
+.icon-location,
+.icon-arrow-right {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.icon-user {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>');
+}
+
+.icon-stats {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20V14"></path></svg>');
+}

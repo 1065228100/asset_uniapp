@@ -1,0 +1,78 @@
+{
+  /*
+   * compilerOptions: TypeScript编译器的配置选项
+   * 这些选项决定了代码如何被编译、检查和处理
+   */
+  "compilerOptions": {
+    /* 启用项目引用功能，允许将TypeScript程序拆分为更小的部分 */
+    "composite": true,
+    /* 跳过对声明文件(.d.ts)的类型检查，可以提高编译性能 */
+    "skipLibCheck": true,
+    /* 指定生成的JavaScript使用的模块系统，ESNext表示使用最新的ECMAScript模块语法 */
+    "module": "ESNext",
+    /* 确定如何解析模块，Node表示使用Node.js的模块解析算法 */
+    "moduleResolution": "Node",
+    /* 允许导入JSON文件作为模块 */
+    "resolveJsonModule": true,
+    /* 禁止this上的隐式any类型，增强类型安全性 */
+    "noImplicitThis": true,
+    /* 允许导入没有默认导出的模块时使用默认导入语法 */
+    "allowSyntheticDefaultImports": true,
+    /* 允许编译JavaScript文件，而不仅仅是TypeScript文件 */
+    "allowJs": true,
+    /* 生成相应的.map文件，用于调试 */
+    "sourceMap": true,
+    /* 设置解析非相对模块名的基本目录 */
+    "baseUrl": ".",
+    /* 路径映射，配置模块导入的别名，@/将指向src目录 */
+    "paths": {
+      "@/*": ["./src/*"],
+      "@models/*": ["./src/models/*"]
+    },
+    /* 编译输出目录 */
+    "outDir": "dist",
+    /* 编译过程中使用的库文件，包括最新的ECMAScript特性和DOM API */
+    "lib": ["esnext", "dom"],
+    /* 项目中包含的类型声明文件 */
+    "types": [
+      /* uni-app官方类型声明 */
+      "@dcloudio/types",
+      /* uni-app类型辅助工具 */
+      "@uni-helper/uni-types",
+      /* 微信小程序类型声明 */
+      "@types/wechat-miniprogram",
+      /* Wot Design组件库的全局类型声明 */
+      // "wot-design-uni/global.d.ts",
+      // "@ttou/uv-typings/shim",
+      // "@ttou/uv-typings/v2",
+      /* z-paging分页组件的类型声明 */
+      "z-paging/types",
+      /* 项目自定义类型声明文件 */
+      "./src/typings.d.ts"
+    ]
+  },
+  /* Vue编译器选项，用于提供更好的Vue SFC文件支持 */
+  "vueCompilerOptions": {
+    /* 使用uni-helper插件来增强IDE对uni-app的支持 */
+    "plugins": ["@uni-helper/uni-types/volar-plugin"]
+  },
+  /* 排除编译的文件/文件夹 */
+  "exclude": ["node_modules"],
+  /* 指定哪些文件应该被TypeScript编译器处理 */
+  "include": [
+    /* 包含src目录下所有TypeScript文件 */
+    "src/**/*.ts",
+    /* 包含src目录下所有JavaScript文件 */
+    "src/**/*.js",
+    /* 包含src目录下所有类型声明文件 */
+    "src/**/*.d.ts",
+    /* 包含src目录下所有TypeScript JSX文件 */
+    "src/**/*.tsx",
+    /* 包含src目录下所有JavaScript JSX文件 */
+    "src/**/*.jsx",
+    /* 包含src目录下所有Vue单文件组件 */
+    "src/**/*.vue",
+    /* 包含src目录下所有JSON文件 */
+    "src/**/*.json"
+  ]
+}
